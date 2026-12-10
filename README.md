@@ -1,139 +1,53 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Khushal Jangid</h1>
 
-  <!-- 1. Cyberpunk Terminal Animated Profile SVG (ASCII Portrait + Laser Scanning) -->
-  <a href="https://github.com/khushal-jangid/khushal-jangid">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khushal-jangid/khushal-jangid/main/dark.svg">
-      <img alt="Khushal Jangid Terminal Profile" src="https://raw.githubusercontent.com/khushal-jangid/khushal-jangid/main/light.svg" width="100%">
-    </picture>
-  </a>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-  <br><br>
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-  <!-- 2. Animated Jet Fighter Heatmap (Jet flies over real contribution grid shooting bullets & blasts) -->
-  <a href="https://github.com/khushal-jangid/khushal-jangid">
-    <img src="https://raw.githubusercontent.com/khushal-jangid/khushal-jangid/main/dist/github-jet.svg" alt="Animated Jet Fighter Heatmap" width="100%" />
-  </a>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=khushal-jangid"><img src="https://www.gitskins.com/api/section/stats?username=khushal-jangid&theme=github-dark&mode=dark" alt="khushal-jangid's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=khushal-jangid&theme=nightowl&hide_border=true&cache_seconds=86400" alt="khushal-jangid's GitHub Streak"  />
+</p>
 
-</div>
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=khushal-jangid&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=khushal-jangid&theme=github-dark&mode=dark" alt="Khushal Jangid's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=khushal-jangid&theme=github-dark&mode=dark" alt="khushal-jangid's Activity Graph" />
+</p>
 
-<br>
+## 🛠️ Languages & Tools
 
-<div align="center">
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-  <!-- Animated Header Typing Effect -->
-  <h1 align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=500&height=60&lines=Hi%2C+I'm+Khushal+Jangid+%F0%9F%91%8B" alt="Header Typing" />
-  </h1>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-  <h3>⚡ Aspiring DevOps & Cloud Engineer | B.Tech CSE Student 🎓</h3>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-  <!-- Typing Animation Subtitle -->
-  <p align="center">
-    <a href="https://github.com/khushal-jangid">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=true&width=600&height=45&lines=Building+Scalable+Cloud+Infrastructure+%E2%98%81%EF%B8%8F;Automating+Everything+with+CI%2FCD+%F0%9F%9A%80;Exploring+DevSecOps+%26+Cloud+Security+%F0%9F%9E%A1%EF%B8%8F;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+AWS+%E2%9A%A1" alt="Subtyping Animation" />
-    </a>
-  </p>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-  <!-- Badges Row -->
-  <p align="center">
-    <a href="https://linkedin.com/in/khushal-jangid"><img src="https://img.shields.io/badge/LinkedIn-Khushal_Jangid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-    <a href="mailto:choyal034@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-    <a href="https://github.com/khushal-jangid"><img src="https://img.shields.io/badge/GitHub-khushal--jangid-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  </p>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-</div>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-<hr style="border: 1px solid #38BDF8;">
-
-## 🛠️ DevOps & Cloud Tech Stack
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Khushal%20Jangid" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
-
-### ☁️ Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure_(Learning)-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-
-### ⚙️ DevOps & CI/CD Automation
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-### 🖥️ Systems & Scripting
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash Scripting](https://img.shields.io/badge/Bash_Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking_&_DNS-000000?style=for-the-badge&logo=wireshark&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
+  <!---->
 </div>
 
-<br>
+<p align="center"><sub>Khushal Jangid</sub></p>
 
-<div align="center">
-  <h3>🔥 Interactive Skill Dashboard</h3>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,jenkins,githubactions,terraform,ansible,linux,bash,git,github,py&perline=7&theme=dark" alt="Skill Icons" />
-  </a>
-</div>
-
----
-
-## 📊 GitHub Performance & Analytics
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <a href="https://github.com/khushal-jangid">
-          <img height="180em" src="https://github-readme-stats.vercel.app/api?username=khushal-jangid&show_icons=true&bg_color=0b1120&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&border_color=1e293b&include_all_commits=true&count_private=true" alt="Khushal's GitHub Stats" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/khushal-jangid">
-          <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushal-jangid&layout=compact&bg_color=0b1120&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&border_color=1e293b&langs_count=6" alt="Top Languages" />
-        </a>
-      </td>
-    </tr>
-  </table>
-
-  <br>
-
-  <a href="https://github.com/khushal-jangid">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=khushal-jangid&background=0B1120&border=1E293B&stroke=38BDF8&alarm=38BDF8&fire=38BDF8&ring=38BDF8&currStreakNum=38BDF8&sideNums=38BDF8&dates=E2E8F0&currStreakLabel=38BDF8&sideLabels=E2E8F0" alt="GitHub Streak" />
-  </a>
-</div>
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-  <a href="https://linkedin.com/in/khushal-jangid">
-    <img src="https://img.shields.io/badge/LinkedIn-Khushal_Jangid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:khushaljangid89@gmail.com">
-    <img src="https://img.shields.io/badge/Email-khushaljangid89@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/khushal-jangid">
-    <img src="https://img.shields.io/badge/GitHub-khushal--jangid-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://twitter.com/khushal_jangid">
-    <img src="https://img.shields.io/badge/Twitter/X-khushal__jangid-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter/X" />
-  </a>
-
-</div>
-
-<br>
-
-<div align="center">
-  <p><i>"Infrastructure as Code, Security by Design, Automation by Habit."</i></p>
-  <img src="https://komarev.com/ghpvc/?username=khushal-jangid&style=flat-square&color=38BDF8" alt="Profile Views" />
-</div>
+<p align="center"><sub>Khushal Jangid · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=khushal-jangid">GitSkins</a></sub></p>
