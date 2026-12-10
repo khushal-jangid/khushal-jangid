@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- Pursuing a Bachelor of Technology (BTech) in Computer Science at Rao Pahlad Singh College of Engineering & Technology, with a foundational academic background in computational science from RPS Group of Institutions. Prior education was completed at Lord Krishna Public School, building a strong base for higher studies.  
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
