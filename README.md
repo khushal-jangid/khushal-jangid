@@ -42,7 +42,23 @@
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Khushal%20Jangid" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Khushal%20Jangid" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://www.buymeacoffee.com/khushaljanb" target="_blank"><img src="https://cdn.simpleicons.org/buymeacoffee/FF813F" alt="Buy Me A Coffee" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+## ☕ Support My Work
+
+If you enjoy my projects and want to support my work, buying me a coffee helps keep everything going!
+
+<div align="center">
+
+<a href="https://www.buymeacoffee.com/khushaljanb"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=khushaljanb&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" /></a>
+
+<a href="https://www.buymeacoffee.com/khushaljanb"><img src="https://img.shields.io/badge/Support%20me%20on%20Buy%20me%20a%20coffee!-FF813F?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Support me on Buy me a coffee!" /></a>
+
+<a href="https://www.buymeacoffee.com/khushaljanb"><img src="assets/bmc-qr.png" width="200" alt="Buy Me A Coffee QR code" /></a>
+
+*Scan the QR code or click the button above.*
+
+</div>
 
 <div align="center">
   <!---->
